@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-062526-DF47-UnitalChannelsContractFixedRankProjectorRegions",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $d$ be a positive integer and let $\\rho_N$ and $\\rho_P$ be density matrices on $\\mathbb C^d$, representing the negative and positive states. For each integer $0\\le k\\le d$, define the rank-$k$ receiver operating characteristic region by\n$$\nR_k(\\rho_N,\\rho_P)=\n\\left\\{\\bigl(\\operatorname{tr}(P\\rho_N),\\operatorname{tr}(P\\rho_P)\\bigr)\n\\ \\middle|\\ P\\in M_d(\\mathbb C),\\ P=P^*=P^2,\\ \\operatorname{rank}P=k\\right\\}.\n$$\nThe two coordinates are the false-positive rate and the true-positive rate, respectively.\n\nBodor and Koniorczyk conjecture that every completely positive, trace-preserving, unital complex-linear map $\\Phi\\colon M_d(\\mathbb C)\\to M_d(\\mathbb C)$ satisfies\n$$\nR_k\\bigl(\\Phi(\\rho_N),\\Phi(\\rho_P)\\bigr)\\subseteq R_k(\\rho_N,\\rho_P)\n\\qquad\\text{for every }0\\le k\\le d.\n$$\nIn other words, for every rank-$k$ orthogonal projector $Q$ on the output, there is a rank-$k$ orthogonal projector $P$ on the input that realizes both rates of $Q$ exactly.",
+          "title": "Fixed-rank ROC contraction under unital quantum channels",
+          "value": "The conjecture asks whether a unital quantum channel preserves the ability to reproduce both ROC coordinates with a projective measurement of a prescribed rank."
+        },
+        "zh": {
+          "statement": "设 $d$ 为正整数，$\\rho_N$ 和 $\\rho_P$ 是 $\\mathbb C^d$ 上的密度矩阵，分别表示负态和正态。对每个满足 $0\\le k\\le d$ 的整数，定义秩为 $k$ 的投影测量所能达到的受试者工作特征区域\n$$\nR_k(\\rho_N,\\rho_P)=\n\\left\\{\\bigl(\\operatorname{tr}(P\\rho_N),\\operatorname{tr}(P\\rho_P)\\bigr)\n\\ \\middle|\\ P\\in M_d(\\mathbb C),\\ P=P^*=P^2,\\ \\operatorname{rank}P=k\\right\\}.\n$$\n两个坐标依次是假阳性率和真阳性率。\n\nBodor 与 Koniorczyk 猜测，对任意完全正、保迹且保单位的复线性映射 $\\Phi\\colon M_d(\\mathbb C)\\to M_d(\\mathbb C)$，对每个满足 $0\\le k\\le d$ 的整数 $k$ 均有\n$$\nR_k\\bigl(\\Phi(\\rho_N),\\Phi(\\rho_P)\\bigr)\\subseteq R_k(\\rho_N,\\rho_P).\n$$\n也就是说，对输出端任意秩为 $k$ 的正交投影 $Q$，都存在输入端一个秩为 $k$ 的正交投影 $P$，使两项概率分别与 $Q$ 所得的取值相同。",
+          "title": "保单位量子信道下固定秩投影的 ROC 可达域收缩",
+          "value": "这个猜想询问，经过保单位量子信道后得到的两项判别概率，是否总能用同秩的输入端投影测量同时复现。"
+        }
+      },
+      "source": {
+        "authors": [
+          "András Bodor",
+          "Mátyás Koniorczyk"
+        ],
+        "locator": "Page sixteen of the preprint, in the paragraph after the proof of Proposition Three at the end of the subsection on the quantum Bhattacharyya coefficient",
+        "path": "README.md",
+        "prior_credit": "András Bodor and Mátyás Koniorczyk posed the conjecture in the March 2016 preprint. Their discussion of two arbitrary quantum states describes the projector regions by rank.",
+        "revision": "8bbd6cc1b055a20ab13f5f5ac584b9be0b3c7368",
+        "sha256": "c0f98b31cc2cf8990cfdbdddbc83eccad2512c013ce75aa403f22172699a8d1d"
+      },
+      "state": "preparing",
+      "target_digest": "70e0448f6f912e380c553d0fa5499a9504e10f7e131d45645e0125dab0cc841f"
+    }
+  }
 }
