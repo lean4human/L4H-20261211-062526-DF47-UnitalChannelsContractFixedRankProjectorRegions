@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The smallest allowed dimension is one. The ambient rank is measured in the space fixed at the start, including for states with smaller support.",
+      "clause": "states-and-space",
+      "conclusion": "Both states feed the input trace coordinates, and their images under the same channel feed the output coordinates.",
+      "definitions": "A density matrix is a Hermitian matrix with nonnegative quadratic form on every complex vector and trace one.",
+      "dependencies": "The complex inner product is represented through conjugated vector entries and matrix multiplication. Hermiticity makes its quadratic form real.",
+      "hypotheses": "The state hypotheses allow every positive semidefinite matrix of unit trace, including singular states and coinciding states.",
+      "nonvacuity": "The identity matrix divided by the dimension has nonnegative quadratic form and trace one, and exists in each positive dimension.",
+      "quantifiers": "The dimension is arbitrary and positive. Both states and the common matrix algebra depend on this one dimension.",
+      "scope_and_credit": "The arbitrary state pair is the setting of page thirteen. The manuscript specifies the common finite measurement space for the conjecture on page sixteen.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The zero projector gives two zero traces. The identity projector gives unit traces for either state at input and output by trace preservation.",
+      "clause": "roc-coordinates",
+      "conclusion": "The two equations compare the false positive rates to each other and the true positive rates to each other, with the same input projector used in both.",
+      "definitions": "Equation Thirty Nine takes the trace of the positive decision operator times a state. The false positive trace uses the negative state and the true positive trace uses the positive state.",
+      "dependencies": "Conjugation of the trace of a product of Hermitian matrices reverses the factors. Cyclicity gives the original trace, so taking its real part preserves the whole value.",
+      "hypotheses": "Each product in the comparison uses a Hermitian projector and a Hermitian density matrix. The channel hypotheses preserve the density conditions for the transformed states.",
+      "nonvacuity": "Every projector gives a pair of readings, so each realizable rank yields actual points before and after the channel.",
+      "quantifiers": "The coordinate function is evaluated for each projector and each of the two density matrices involved in the rank comparison.",
+      "scope_and_credit": "The trace readout comes from Bodor and Koniorczyk on page twelve. The false positive horizontal coordinate and true positive vertical coordinate agree with Figure Four.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The projector of rank zero is the zero matrix, and the only projector of dimension rank is the identity matrix.",
+      "clause": "rank-of-projectors",
+      "conclusion": "The rank condition holds for the projector that realizes both of the output rates; a distinct projector for each coordinate would change the obligation.",
+      "definitions": "A self adjoint idempotent is an orthogonal projector. Its eigenvalues are zero and one, so the complex trace equals the number of eigenvalues equal to one.",
+      "dependencies": "The trace and rank equivalence uses the finite dimensional spectral theorem for Hermitian matrices and the idempotence relation.",
+      "hypotheses": "The output projector is subject to the specified rank, self adjointness and idempotence. The input witness must satisfy those same conditions.",
+      "nonvacuity": "The projection onto the first prescribed number of coordinate vectors gives a witness to the feasibility of each allowed rank.",
+      "quantifiers": "The same natural rank parameter is used for both projectors. It ranges from zero through the dimension, inclusive.",
+      "scope_and_credit": "Page thirteen and Figure Four describe the fixed rank regions whose contraction is conjectured on page sixteen.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Auxiliary size one recovers positivity of the channel itself. The extra size zero in Lean has no vector or matrix entries and imposes no further condition.",
+      "clause": "unital-channel",
+      "conclusion": "The same map transforms both states. Its unitality is the added hypothesis for the conjectured fixed rank inclusion.",
+      "definitions": "The amplification applies the map to each system matrix block while leaving the auxiliary indices fixed. The identity matrix condition is unitality in the state picture.",
+      "dependencies": "The product of finite index types describes the tensor amplification, and the matrix identity describes the unit required to be preserved.",
+      "hypotheses": "The manuscript gives all three channel hypotheses. In the context of Proposition Three, the state map has a measurement dual that takes normalized measurements to normalized measurements, reflecting trace preservation.",
+      "nonvacuity": "The identity channel is completely positive at every finite auxiliary size and preserves trace and identity on the system algebra.",
+      "quantifiers": "The map ranges over complex linear endomorphisms. Trace preservation ranges over all matrices, and complete positivity ranges over every finite auxiliary size and positive block matrix.",
+      "scope_and_credit": "Proposition Three on page fifteen supplies the state channel context. Bodor and Koniorczyk add unitality in the separate conjecture on page sixteen.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Both endpoint ranks give equal singleton regions because the channel preserves the traces of both states.",
+      "clause": "fixed-rank-inclusion",
+      "conclusion": "The transformed region is a subset of the original region. A single input projector realizes both prescribed output coordinates exactly.",
+      "definitions": "Each region is the image of the fixed rank orthogonal projectors under the pair of trace coordinates of the corresponding two states.",
+      "dependencies": "Unfolding membership in the two image sets yields the two simultaneous trace equalities at the required rank. No optimization or closure is needed.",
+      "hypotheses": "Use one finite dimensional algebra, the same pair of input states, their images under the chosen channel and one rank in the allowed range.",
+      "nonvacuity": "There are output projectors at every allowed rank. The identity channel admits the output projector itself as the input witness for every state pair.",
+      "quantifiers": "For each valid rank and every output projector of that rank, the existence quantifier requires an input projector of the same rank.",
+      "scope_and_credit": "This is the independent conjecture immediately after Proposition Three. The claim on page fifteen about the fidelity measurement asks whether specified cumulative points lie on the optimal boundary.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "a4e8ab0b13709944fa2f52386401a89dda811e41e64bb82541b04874553d9d0c",
+  "repository": "lean4human/L4H-20261211-062526-DF47-UnitalChannelsContractFixedRankProjectorRegions",
+  "reviewer_operation": "site-review-zBn0nmmL7CJPDkih8qj3smoYG9ooX-spF-0qE8Vg0_Y",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Page sixteen contains the entire fixed rank contraction conjecture. Equation Thirty Nine on page twelve gives both trace coordinates. Page thirteen identifies the rank partition and both endpoint ranks. Proposition Three and its proof give the state channel setting and the direction of contraction. The frozen manuscript and target state all these conditions and express membership in the original region by one same rank input projector that matches both transformed rates. The independently posed fidelity measurement question on page fifteen concerns the upper boundary of the full feasible region.",
+  "source_digest": "c0f98b31cc2cf8990cfdbdddbc83eccad2512c013ce75aa403f22172699a8d1d",
+  "target_id": "proposition"
+}

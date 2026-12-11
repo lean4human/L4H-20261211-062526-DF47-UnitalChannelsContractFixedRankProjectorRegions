@@ -24,6 +24,30 @@
           "value": "这个猜想询问，经过保单位量子信道后得到的两项判别概率，是否总能用同秩的输入端投影测量同时复现。"
         }
       },
+      "review": {
+        "boundary_cases": "Rank zero yields the origin and full rank yields the point with both entries equal to one. Dimension one and singular states are included. The empty auxiliary space adds a vacuous positivity test.",
+        "correspondence": {
+          "conclusion": "For each permitted rank, the region of the transformed pair is included in the region of the original pair. One input projector realizes both output coordinates simultaneously at that same rank.",
+          "correspondence": "The statement compares occupied points by keeping the projector rank fixed. The trace pair is ordered by false positive rate and then true positive rate, and inclusion gives the universal output and existential input projectors in Lean.",
+          "definitions": "Equation Thirty Nine gives both traces. Page thirteen groups orthogonal projector readouts by rank. In Lean, an orthogonal projector has only zero and one as eigenvalues, which makes its trace equal to its rank.",
+          "hypotheses": "The same finite complex measurement space carries both density matrices and the state channel. The channel is complex linear, completely positive, trace preserving and unital. Each matrix being measured is Hermitian, positive semidefinite and has unit trace.",
+          "reviewer": "site-review-zBn0nmmL7CJPDkih8qj3smoYG9ooX-spF-0qE8Vg0_Y",
+          "scope": "Page thirteen counts projector ranks in the space of the states' common support. The target fixes a single finite measurement space for the comparison, with rank in that space measured before and after the channel. For this universal common-space conjecture, the case of states with full support in that space suffices. Mix both input states with the same positive proportion of the maximally mixed state to make the states on both sides full rank. Unitality makes the resulting affine change in the two coordinates identical at each prescribed rank, and its coefficient on the original coordinates is positive.",
+          "source_statement": "On page sixteen, the paragraph after the proof of Proposition Three conjectures contraction for the ROC regions at each given projector rank under unital maps."
+        },
+        "dependencies": "Mathlib supplies finite complex matrices, linear maps, conjugate transpose and trace. The target defines its positivity, density, rank and channel conditions directly using these objects.",
+        "domains": "Dimension is a positive natural number. States and projectors are square complex matrices on that dimension, the channel maps this algebra to itself, and the two trace coordinates are real.",
+        "evidence": {
+          "audit_sha256": "34eaf1468e25d3c7e49b0ec2ea94c8d504fe4cf0147c7585eeedb7226aa961a1",
+          "owner_pull_request": 1,
+          "proposal_sha256": "a4e8ab0b13709944fa2f52386401a89dda811e41e64bb82541b04874553d9d0c"
+        },
+        "nonvacuity": "The maximally mixed state and identity channel satisfy the state and channel assumptions in every positive dimension. Coordinate subspace projections realize every rank in the allowed range.",
+        "preparer": "site-publication-8bbd6cc1b055a20ab13f5f5ac584b9be0b3c7368",
+        "reviewer": "site-review-zBn0nmmL7CJPDkih8qj3smoYG9ooX-spF-0qE8Vg0_Y",
+        "source_sha256": "c0f98b31cc2cf8990cfdbdddbc83eccad2512c013ce75aa403f22172699a8d1d",
+        "target_digest": "70e0448f6f912e380c553d0fa5499a9504e10f7e131d45645e0125dab0cc841f"
+      },
       "source": {
         "authors": [
           "András Bodor",
@@ -35,7 +59,7 @@
         "revision": "8bbd6cc1b055a20ab13f5f5ac584b9be0b3c7368",
         "sha256": "c0f98b31cc2cf8990cfdbdddbc83eccad2512c013ce75aa403f22172699a8d1d"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "70e0448f6f912e380c553d0fa5499a9504e10f7e131d45645e0125dab0cc841f"
     }
   }
